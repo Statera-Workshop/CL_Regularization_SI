@@ -1,0 +1,49 @@
+{
+  "model": "cl_si",
+  "group": "CL",
+  "stage": "S-train",
+  "metric": "avg_acc_6tasks",
+  "value": 0.9203123946984609,
+  "baseline": 0.9074217677116394,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.9174
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-28 14:47:37",
+  "extra": {
+    "til": [
+      0.9481605291366577,
+      0.9581239223480225,
+      0.8524305820465088,
+      0.951298713684082,
+      0.8996655344963074,
+      0.912195086479187
+    ],
+    "cil": [
+      0.3913043439388275,
+      0.805695116519928,
+      0.4149305522441864,
+      0.5681818127632141,
+      0.4080267548561096,
+      0.3967479467391968
+    ],
+    "forgetting": 0.010210394859313965,
+    "ref_forgetting": 0.08236654996871948,
+    "scenario": "TIL",
+    "ref_sequential": 0.9074217677116394,
+    "epochs": 15,
+    "loss_curve": "mean over tasks, 100 positions",
+    "light_reimplementation": true,
+    "seed": 777,
+    "train_min": 0.5,
+    "peak_vram_gb": 0.68,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.7680167978184189,
+  "last10_loss": 0.1922172915830544,
+  "steps": 100,
+  "gpu_h": 0.009,
+  "end": "2026-12-28 14:48:09"
+}
